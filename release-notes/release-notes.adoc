@@ -11,9 +11,9 @@ summary: Fornece informações importantes sobre esta versão do servidor SnapCe
 
 
 [role="lead"]
-Conheça os novos recursos e melhorias disponíveis nas versões 6.2, 6.2.1 e 6.2.2 do SnapCenter.
+Conheça os novos recursos e aprimoramentos disponíveis no SnapCenter 6.2, 6.2.1, 6.2.2 e 6.2.3.
 
-Para obter uma lista completa dos novos recursos e melhorias, consulte link:what's-new-in-snapcenter622.html["O que há de novo no SnapCenter 6.2.2"].
+Para obter uma lista completa dos novos recursos e melhorias, consulte link:what's-new-in-snapcenter623.html["O que há de novo no SnapCenter 6.2.3"]. Para obter uma lista completa dos novos recursos e melhorias, consulte link:what's-new-in-snapcenter622.html["O que há de novo no SnapCenter 6.2.2"].
 
 Para obter uma lista completa dos novos recursos e melhorias, consulte link:what's-new-in-snapcenter621.html["O que há de novo no SnapCenter 6.2.1"].
 

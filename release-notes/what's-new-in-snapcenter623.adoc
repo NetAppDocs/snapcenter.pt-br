@@ -1,0 +1,18 @@
+---
+permalink: 'release-notes/what"s-new-in-snapcenter623.html' 
+sidebar: sidebar 
+keywords: what is new, features, enhancements, 6.2.3 
+summary: A versão 6.2.3 do SnapCenter software não apresenta novos recursos ou melhorias e inclui apenas correções de bugs conhecidos e atualizações de versão qualificadas para o SnapCenter Server e plug-ins. 
+---
+= Novidades no software SnapCenter 6.2.3
+:allow-uri-read: 
+:icons: font
+:imagesdir: ../media/
+
+
+[role="lead"]
+A versão 6.2.3 do SnapCenter software não apresenta novos recursos ou melhorias.
+
+Inclui apenas correções de bugs conhecidos e atualizações das versões qualificadas para o SnapCenter Server e plug-ins. Consulte a link:https://library.netapp.com/ecm/ecm_download_file/ECMLP3359467["SnapCenter Notas de lançamento"^] para obter mais detalhes.
+
+Para atualizar seus hosts para o SnapCenter 6.2.3, consulte *Atualizar Hosts para o SnapCenter 6.2.3* no link:https://library.netapp.com/ecm/ecm_download_file/ECMLP3359467["SnapCenter Notas de lançamento"^] para obter mais detalhes sobre como atualizar seus hosts.

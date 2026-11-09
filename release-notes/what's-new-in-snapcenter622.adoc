@@ -11,4 +11,6 @@ summary: A versão 6.2.2 do SnapCenter software não apresenta novos recursos ou
 
 
 [role="lead"]
-A versão 6.2.2 do SnapCenter software não apresenta novos recursos ou melhorias. Inclui apenas correções de bugs conhecidos e atualizações das versões qualificadas para o SnapCenter Server e plug-ins. Consulte a link:https://library.netapp.com/ecm/ecm_download_file/ECMLP3359467["SnapCenter 6.2.2 Notas de lançamento"^] para obter mais detalhes.
+A versão 6.2.2 do SnapCenter software não apresenta novos recursos ou melhorias.
+
+Inclui apenas correções de bugs conhecidos e atualizações das versões qualificadas para o SnapCenter Server e plug-ins. Consulte a link:https://library.netapp.com/ecm/ecm_download_file/ECMLP3359467["SnapCenter Notas de lançamento"^] para obter mais detalhes.

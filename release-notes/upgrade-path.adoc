@@ -4,7 +4,7 @@ sidebar: sidebar
 keywords: upgrade paths, supported, upgrade to SnapCenter 
 summary: Os caminhos de atualização suportados pelo SnapCenter. 
 ---
-= Caminhos de atualização compatíveis para o SnapCenter
+= Caminhos de atualização para o SnapCenter
 :allow-uri-read: 
 :icons: font
 :imagesdir: ../media/
@@ -15,6 +15,23 @@ O caminho de atualização mostra quais versões do SnapCenter você pode atuali
 
 
 NOTE: Se você atualizar o SnapCenter Server para 6.2, atualize também os plug-ins para 6.2.
+
+
+
+[[recommended-upgrade-path]]
+== Caminho de atualização recomendado
+
+A NetApp recomenda atualizar para a versão mais recente compatível do SnapCenter, 6.2.3, para garantir a compatibilidade e o desempenho ideal com o SnapCenter.
+
+
+CAUTION: Para atualizar para o SnapCenter 6.2.3 a partir de uma versão anterior à 6.0 ou da 6.0, primeiro atualize para a versão 6.1P3, que é compatível com .NET 8 e Java 11, e depois atualize para a versão 6.2.3, que é compatível com .NET 10 e Java 17. Não utilize a versão 6.2.2 nem qualquer outra versão intermediária como parte do caminho de atualização, a menos que você já a esteja utilizando.
+
+Consulte *Atualizar hosts para o SnapCenter 6.2.3* no link:https://library.netapp.com/ecm/ecm_download_file/ECMLP3359467["SnapCenter Notas de lançamento"^] para obter mais detalhes sobre como atualizar seus hosts.
+
+
+
+[[supported-upgrade-paths]]
+=== Caminhos de atualização suportados
 
 |===
 | Se você estiver na versão do servidor SnapCenter... | Você pode atualizar diretamente o servidor SnapCenter para... | Versões de plug-in suportadas 
@@ -45,7 +62,7 @@ NOTE: Se você atualizar o SnapCenter Server para 6.2, atualize também os plug-
 
 
 
-.3+| 6,1  a| 
+.4+| 6,1  a| 
 6,2
  a| 
 * 6,1
@@ -66,7 +83,14 @@ NOTE: Se você atualizar o SnapCenter Server para 6.2, atualize também os plug-
 
 
 
-.2+| 6,2 | 6.2.1  a| 
+| 6.2.3  a| 
+* 6.2.2
+* 6.2.3
+
+
+
+
+.3+| 6,2 | 6.2.1  a| 
 * 6,2
 
 
@@ -74,6 +98,13 @@ NOTE: Se você atualizar o SnapCenter Server para 6.2, atualize também os plug-
 
 | 6.2.2  a| 
 * 6,2
+
+
+
+
+| 6.2.3  a| 
+* 6.2.2
+* 6.2.3
 
 
 |===

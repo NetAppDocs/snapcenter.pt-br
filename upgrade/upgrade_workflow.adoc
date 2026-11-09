@@ -19,8 +19,20 @@ image::../media/upgrade_workflow.gif[atualizar fluxo de trabalho]
 
 
 
+[[recommended-upgrade-path]]
+== Caminho de atualização recomendado
+
+A NetApp recomenda atualizar para a versão mais recente compatível do SnapCenter, 6.2.3, para garantir a compatibilidade e o desempenho ideal com o SnapCenter.
+
+
+CAUTION: Para atualizar para o SnapCenter 6.2.3 a partir de uma versão anterior à 6.0 ou da 6.0, primeiro atualize para a versão 6.1P3, que é compatível com .NET 8 e Java 11, e depois atualize para a versão 6.2.3, que é compatível com .NET 10 e Java 17. Não utilize a versão 6.2.2 nem qualquer outra versão intermediária como parte do caminho de atualização, a menos que você já a esteja utilizando.
+
+Consulte *Atualizar hosts para o SnapCenter 6.2.3* no link:https://library.netapp.com/ecm/ecm_download_file/ECMLP3359467["SnapCenter Notas de lançamento"^] para obter mais detalhes sobre como atualizar seus hosts.
+
+
+
 [[supported-upgrade-paths]]
-== Caminhos de atualização suportados
+=== Caminhos de atualização suportados
 
 Esta seção mostra quais versões do SnapCenter você pode atualizar e quais versões de plug-in são suportadas.
 
@@ -56,7 +68,7 @@ NOTE: Se você atualizar o SnapCenter Server para 6.2, atualize também os plug-
 
 
 
-.3+| 6,1  a| 
+.4+| 6,1  a| 
 6,2
  a| 
 * 6,1
@@ -77,7 +89,14 @@ NOTE: Se você atualizar o SnapCenter Server para 6.2, atualize também os plug-
 
 
 
-.2+| 6,2 | 6.2.1  a| 
+| 6.2.3  a| 
+* 6.2.2
+* 6.2.3
+
+
+
+
+.3+| 6,2 | 6.2.1  a| 
 * 6,2
 
 
@@ -87,5 +106,14 @@ NOTE: Se você atualizar o SnapCenter Server para 6.2, atualize também os plug-
 * 6,2
 
 
+
+
+| 6.2.3  a| 
+* 6.2.2
+* 6.2.3
+
+
 |===
+Consulte *Atualizar hosts para o SnapCenter 6.2.3* na link:https://library.netapp.com/ecm/ecm_download_file/ECMLP3359467["SnapCenter Notas de lançamento"^] para obter mais detalhes sobre como atualizar seus hosts para o SnapCenter 6.2.3.
+
 Para saber como atualizar o SnapCenter Plug-in for VMware vSphere, consulte https://docs.netapp.com/us-en/sc-plugin-vmware-vsphere/scpivs44_upgrade.html["Atualize o plug-in do SnapCenter para o VMware vSphere"^] .
