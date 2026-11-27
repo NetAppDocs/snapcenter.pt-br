@@ -14,12 +14,14 @@ summary: Você pode usar o SnapCenter para restaurar e recuperar dados de um ou 
 Você pode usar o SnapCenter para restaurar e recuperar dados de um ou mais backups.
 
 .Antes de começar
+* Nenhuma aplicação deve estar conectada ao banco de dados. O SnapCenter verifica se há conexões e interrompe a operação de restauração caso exista alguma.
 * Você deve ter feito backup dos grupos de recursos ou recursos.
 * Você deve ter cancelado qualquer operação de backup que esteja atualmente em andamento para o recurso ou grupo de recursos que deseja restaurar.
+* Nenhuma aplicação deve estar conectada ao banco de dados. O SnapCenter verifica se há conexões e interrompe a restauração caso exista alguma.
 * Para comandos pré-restauração, pós restauração, montagem e desmontagem, você deve verificar se os comandos existem na lista de comandos disponível no host do plug-in a partir dos seguintes caminhos:
 +
-** Localização padrão no host do Windows: _C: Arquivos de programas/NetApp/SnapCenter/SnapCenter Plug-in Creator/etc/allowed_commands.config_
-** Localização padrão no host Linux: _/opt/NetApp/SnapCenter/scc/etc/allowed_Commands.config_
+** Localização padrão no host Windows: `C:\Program Files\NetApp\SnapCenter\Snapcenter Plug-in Creator\etc\allowed_commands.config`
+** Localização padrão no host Linux: `/opt/NetApp/snapcenter/scc/etc/allowed_commands.config`
 
 
 
@@ -28,13 +30,35 @@ Você pode usar o SnapCenter para restaurar e recuperar dados de um ou mais back
 NOTE: Se os comandos não existirem na lista de comandos, a operação falhará.
 
 .Sobre esta tarefa
-* Para recursos descoberta automática, a restauração é suportada com SFSR.
-* A recuperação automática não é suportada.
-* Para a versão ONTAP 9.12,1 e inferior, os clones criados a partir dos snapshots do SnapLock Vault como parte da restauração herdarão o tempo de expiração do SnapLock Vault. O administrador do storage deve limpar manualmente os clones após o tempo de expiração do SnapLock.
+* Quando você seleciona Recurso completo, o SnapCenter restaura o banco de dados usando o Single File SnapRestore (SFSR). Ele não reverte o volume, e a reversão de volume não é oferecida para recursos Db2 descobertos automaticamente. A tabela descreve o que é restaurado para cada tipo de armazenamento.
+* Os arquivos de dados são os arquivos nos caminhos de storage de banco de dados, nos contêineres de tablespace, no diretório local do banco de dados e no caminho do banco de dados. O caminho do log ativo, o diretório base da instância e os caminhos do log de arquivamento são excluídos.
+* O SnapCenter não executa o comando Db2 `ROLLFORWARD` após uma restauração, e a recuperação automática não é suportada. Para bancos de dados com registro em arquivo, execute  `ROLLFORWARD` manualmente após a conclusão da restauração.
+* Ao restaurar de um backup secundário (espelhado ou em cofre), o SnapCenter usa uma restauração do SnapMirror dos mesmos arquivos (NAS) ou LUNs (SAN).
 
+
+A tabela a seguir descreve como o SnapCenter realiza uma restauração completa de um recurso descoberto automaticamente, com base no tipo de armazenamento.
+
+|===
+| Armazenamento | Restauração completa de recursos 
+
+
+ a| 
+NAS
+ a| 
+O SFSR abrange somente os arquivos de dados Db2 gravados. A reversão de volume não é utilizada. Os logs online (ativos) e os logs arquivados do Db2 não são restaurados, portanto as transações gravadas após o backup permanecem disponíveis para roll forward.
+
+
+
+ a| 
+SAN
+ a| 
+SFSR de LUNs inteiras: cada LUN por trás de um sistema de arquivos que contém arquivos de dados. Tudo o mais nessas LUNs também é restaurado, incluindo arquivos de log que compartilham uma LUN com dados. Um sistema de arquivos que contém apenas arquivos de log ou de arquivamento não é restaurado.
+
+|===
+Para o ONTAP 9.12.1 e versões anteriores, os clones criados a partir de snapshots do SnapLock Vault como parte de uma restauração herdam o tempo de expiração do SnapLock Vault. Após o tempo de expiração do SnapLock passar, o administrador de storage deve limpar manualmente os clones.
 
 .Passos
-. No painel de navegação esquerdo, clique em *Resources* e selecione o plug-in apropriado na lista.
+. No painel de navegação esquerdo, selecione *Resources* e, em seguida, selecione o plug-in apropriado na lista.
 . Na página recursos, filtre recursos da lista suspensa *Exibir* com base no tipo de recurso.
 +
 Os recursos são exibidos juntamente com o tipo, host, grupos de recursos e políticas associados e status.
@@ -44,7 +68,7 @@ Os recursos são exibidos juntamente com o tipo, host, grupos de recursos e pol�
 NOTE: Embora um backup possa ser para um grupo de recursos, ao restaurar, você deve selecionar os recursos individuais que deseja restaurar.
 
 +
-Se o recurso não estiver protegido, ""não protegido"" é exibido na coluna Estado geral. Isso pode significar que o recurso não está protegido ou que o recurso foi protegido por um usuário diferente.
+Se o recurso não estiver protegido, `Not protected` será exibido na coluna Status geral. Isso pode significar que o recurso não está protegido ou que o backup do recurso foi feito por outro usuário.
 
 . Selecione o recurso ou selecione um grupo de recursos e, em seguida, selecione um recurso nesse grupo.
 +
@@ -55,22 +79,18 @@ A página de topologia do recurso é exibida.
 +
 image::../media/restoring_resource.gif[restaurar recursos]
 
-. Na página Restaurar escopo, selecione *recurso completo* para restaurar os volumes de dados configurados do banco de dados IBM DB2.
-. Na página operações anteriores, insira pré-restauração e desmonte comandos para serem executados antes de executar um trabalho de restauração.
-+
-Os comandos de desmontagem não são necessários para recursos detetados automaticamente.
-
-. Na página Post OPS, insira os comandos mount e POST Restore para serem executados após a execução de um trabalho de restauração.
-+
-Os comandos de montagem não são necessários para recursos detetados automaticamente.
-
+. Na página Escopo de Restauração, selecione *Recurso Completo* para restaurar os arquivos de dados gravados (NAS) ou os LUNs (SAN) do banco de dados Db2.
+. Na página de pré-operações, insira os comandos de pré-restauração a serem executados antes da tarefa de restauração. O campo de comando de desmontagem não é exibido para recursos descobertos automaticamente. Esta etapa é opcional.
+. Na página Pós-operações, insira os comandos pós-restauração a serem executados após a tarefa de restauração. O campo de comando de montagem não é exibido para recursos descobertos automaticamente. Esta etapa é opcional.
 . Na página notificação, na lista suspensa *preferência de e-mail*, selecione os cenários nos quais você deseja enviar os e-mails.
 +
 Você também deve especificar os endereços de e-mail do remetente e do destinatário e o assunto do e-mail. O SMTP também deve ser configurado na página *Configurações* > *Configurações globais*.
 
-. Revise o resumo e clique em *Finish*.
-. Monitorize o progresso da operação clicando em *Monitor* > *trabalhos*.
+. Revise o resumo e selecione *Finish*.
+. Monitorize o progresso da operação selecionando *Monitor* > *trabalhos*.
 
 
 .Depois de terminar
-A recuperação só é possível se o status Rollforward estiver no status "DB pendente". Este status é aplicável a bancos de dados DB2 com Registro de arquivo ativado.
+* O *registro de arquivamento* SnapCenter inicializa o banco de dados como `MIRROR` e o mantém no estado `DB pending`. O SnapCenter verifica o status de rollforward após a inicialização. Se o status não for nem `DB pending` nem `not pending`, a tarefa de restauração falhará. Execute `ROLLFORWARD DATABASE <name> TO END OF LOGS AND STOP` ou até um ponto específico no tempo manualmente. No NAS, os logs não são sobrescritos, portanto você pode fazer rollforward até o final dos logs.
+* *O registro circular* SnapCenter inicializa o banco de dados como `SNAPSHOT` e não é necessário nenhum roll forward.
+

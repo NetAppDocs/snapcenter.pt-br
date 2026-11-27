@@ -1938,23 +1938,8 @@
   <block id="718d9231009edb9654b9f6f52346a835" category="list-text">Firewalls, proxies ou outros dispositivos de rede não devem interferir nas conexões.</block>
   <block id="eceb61ca100437ca326b49341fc1f909" category="list-text">Se você especificar uma porta personalizada ao instalar o SnapCenter, adicione uma regra de firewall no host do plug-in para essa porta para o Loader de plug-ins do SnapCenter.</block>
   <block id="29e256a27c9d420cee02c5cda005de01" category="paragraph">A tabela a seguir lista as diferentes portas e seus valores padrão.</block>
-  <block id="18622e175ff22b2375f9cbc2314b3285" category="paragraph">Porta de comunicação SnapCenter SMCore</block>
-  <block id="a22e3c4898555ed30acf91192f3c301a" category="paragraph">Porta de serviço do Agendador</block>
-  <block id="0703d446ecd330b75f76dab17472df37" category="paragraph">Esta porta é usada para orquestrar os fluxos de trabalho do agendador do SnapCenter para todos os plug-ins gerenciados dentro do host do servidor SnapCenter de maneira centralizada.</block>
-  <block id="064270f4c1b637c782011391ccc057cb" category="paragraph">Porto RabbitMQ</block>
-  <block id="c55a170d16570920e099a9e43d38db67" category="paragraph">Esta é a porta padrão em que o RabbitMQ escuta e é usada para comunicação entre o serviço de Agendador e o SnapCenter.</block>
-  <block id="91ca015b30de2a05aff2f16ec93231dd" category="paragraph">Porta MySQL</block>
-  <block id="4abc501abe98e95144eba2c4d17174ad" category="paragraph">Hosts de plug-in do Windows</block>
-  <block id="31287d49a8a96de2e8d195c76a865396" category="paragraph">Hosts plug-in Linux ou AIX</block>
   <block id="6999d09aed9c7b160e001c5345554e29" category="inline-link">Adicione hosts e instale o plug-in do SnapCenter para Microsoft Windows</block>
-  <block id="7d75ac58eb57fae611a633f5e57d62d0" category="paragraph">A porta JDBC padrão é usada pelo plug-in para Oracle para conexão com o banco de dados Oracle.</block>
-  <block id="10dbf6dc6b3b30fd58efded1253516d8" category="paragraph">Plug-in do SnapCenter para banco de dados do Exchange</block>
-  <block id="b0ca30368b247fa738c8bdba36dd4d73" category="paragraph">A porta NET.TCP padrão é usada pelo plug-in para Windows para conetar-se aos retornos de chamada do Exchange VSS.</block>
   <block id="43e4843cc378c4665771060dbab161eb" category="inline-link-macro">Adicione hosts e instale o Plug-in para o Exchange</block>
-  <block id="cc0974b8a511f2e4b4d021cda6e5e820" category="paragraph">Plug-ins compatíveis com NetApp para SnapCenter</block>
-  <block id="48552dce4d9810446c70f66f21f08120" category="paragraph">Porta de comunicação do cluster ONTAP ou SVM</block>
-  <block id="a26bff28c23606c7396b4619af8af1bd" category="paragraph">A porta é usada pela sal (camada de abstração de storage) para comunicação entre o host que executa o servidor SnapCenter e o SVM. Atualmente, a porta também é usada pelo sal em hosts plug-in do SnapCenter para Windows para comunicação entre o host do plug-in do SnapCenter e o SVM.</block>
-  <block id="5afe34fece774db451a111901841c2f9" category="paragraph">Para um locatário único de contentor de banco de dados multitenant (MDC), o número da porta termina com 13; para não MDC, o número da porta termina com 15.</block>
   <block id="a344a2fc65197b27dcccc38ac1ef85a3" category="inline-link">Adicione hosts e instale pacotes plug-in em hosts remotos.</block>
   <block id="b9bb47785399146845eaead624481439" category="paragraph">Embora as trusts de domínio, florestas de vários domínios e trusts de vários domínios sejam suportados, os domínios de floresta cruzada não são suportados. A documentação da Microsoft sobre domínios e trusts do ative Directory contém mais informações.</block>
   <block id="017007d9e00e31e53994cdd0aad0c593" category="admonition">Depois de instalar o servidor SnapCenter, você não deve alterar o domínio no qual o host SnapCenter está localizado. Se você remover o host do servidor SnapCenter do domínio em que estava quando o servidor SnapCenter foi instalado e tentar desinstalar o servidor SnapCenter, a operação de desinstalação falhará.</block>
@@ -2017,7 +2002,6 @@
   <block id="ace028fe1c5dc8fb39091440d89fd9fd" category="cell">Requisitos de host do Linux</block>
   <block id="3dbe205a1db3f8f677f2e971edc8976d" category="paragraph">Apenas as versões em inglês, alemão, japonês e chinês simplificado dos sistemas operacionais são suportadas.</block>
   <block id="e7074f744b12e993cbdc6c77ee980b3e" category="list-text">Red Hat Enterprise Linux (RHEL) 8 e 9</block>
-  <block id="447430d602cceb081264e037425cd96e" category="list-text">SUSE Linux Enterprise Server (SLES) 15</block>
   <block id="44e5a606cb3fbfaed79ce8eb853ed886" category="paragraph">Contagem mínima de CPU</block>
   <block id="39d305d656d2efca941f50ce8253a426" category="paragraph">4 núcleos</block>
   <block id="a88605ea0ad2e6919ae06fa5bb9e26d2" category="paragraph">RAM mínima</block>
@@ -2028,7 +2012,6 @@
   <block id="a1fb12d161d2304544584ed2d9b82082" category="admonition">Se você tiver o repositório SnapCenter na mesma unidade em que o servidor SnapCenter está instalado, então é recomendável ter 15 GB.</block>
   <block id="9f101c0e6e5929a04c9e7663fdf91eda" category="paragraph">15 GB</block>
   <block id="eab6f98d53a6f96361c17edca2b02553" category="paragraph">Espaço mínimo no disco rígido para o repositório SnapCenter</block>
-  <block id="d6874413f4fac004d1cb83f02eccc33c" category="admonition">OBSERVAÇÃO: Se você tiver o servidor SnapCenter na mesma unidade em que o repositório SnapCenter está instalado, então é recomendável ter 15 GB.</block>
   <block id="149d1be25c7d76696b875863179ac66d" category="list-text">O nginx é um servidor web que pode ser usado como proxy reverso</block>
   <block id="6d4ed4face9b51c5caae12208e47fa1e" category="paragraph">PAM (Pluggable Authentication Modules) é uma ferramenta de segurança do sistema que permite que os administradores de sistema definam a política de autenticação sem ter que recompilar programas que fazem a autenticação.</block>
   <block id="ba7cbf773bd0f0004c4d97fba5034cdb" category="summary">Você deve conhecer o sistema de storage suportado, as aplicações e os bancos de dados.</block>
@@ -3479,16 +3462,11 @@
   <block id="dbe6efc32c385295f1a9ba3e243e0be2" category="paragraph">Se o recurso não estiver protegido, ""não protegido"" é exibido na coluna Estado geral. Isso pode significar que o recurso não está protegido ou que o recurso foi protegido por um usuário diferente.</block>
   <block id="8472a70cb1c7c9b05987720df3eec96a" category="list-text">Selecione o recurso ou selecione um grupo de recursos e, em seguida, selecione um recurso nesse grupo.</block>
   <block id="498bd352a95e11b9ca37bc1c4bfbc11d" category="image-alt">restaurar recursos</block>
-  <block id="ebf2b152acd84c2b64a2816e05a1253c" category="list-text">Na página Restaurar escopo, selecione *recurso completo* para restaurar os volumes de dados configurados do banco de dados IBM DB2.</block>
-  <block id="509e2ba2190a9690c9ebff6cb0e2b74d" category="paragraph">Os comandos de desmontagem não são necessários para recursos detetados automaticamente.</block>
-  <block id="c90dd548c691ca9f32913357e116af19" category="paragraph">Os comandos de montagem não são necessários para recursos detetados automaticamente.</block>
-  <block id="63da44e9da033b590dde9b4ad197a492" category="paragraph">A recuperação só é possível se o status Rollforward estiver no status "DB pendente". Este status é aplicável a bancos de dados DB2 com Registro de arquivo ativado.</block>
   <block id="dd5f630f41cdfc02249f05e881feeef5" category="summary">O fluxo de trabalho de restauração e recuperação inclui Planejamento, execução das operações de restauração e monitoramento das operações.</block>
   <block id="e30c3d908a4ed515e16791b672cc0709" category="doc">Restaure o fluxo de trabalho</block>
   <block id="f221802dd348fa7fec376c674a7bceda" category="paragraph">O fluxo de trabalho a seguir mostra a sequência na qual você deve executar a operação de restauração:</block>
   <block id="6bd0747e41f5cc71876f961107d5cde4" category="paragraph"><block ref="5c7d1c91ee3f41bdd6f718a502a5613f" category="inline-link-rx"></block>.</block>
   <block id="ba315e9de1111ac853f33529fa2cd3d3" category="doc">Restaurar um backup de recursos adicionado manualmente</block>
-  <block id="0ddabc0cd6d62f0dd9bfd16db895a073" category="list-text">Se você selecionar *Complete Resource*, todos os volumes de dados configurados do banco de dados IBM DB2 serão restaurados.</block>
   <block id="be786b6916e284b80ab94c9292822f55" category="paragraph">Se o recurso contiver volumes ou qtrees, os instantâneos obtidos após o instantâneo selecionado para restauração nesses volumes ou qtrees serão excluídos e não poderão ser recuperados. Além disso, se qualquer outro recurso estiver hospedado nos mesmos volumes ou qtrees, esse recurso também será excluído.</block>
   <block id="e57982197dd9cb2dade8d5ebc3ffa4ab" category="paragraph">Pode selecionar vários LUNs.</block>
   <block id="5c18d7aa6631fa3200cd47964b878e6b" category="admonition">Se você selecionar *All*, todos os arquivos nos volumes, qtrees ou LUNs serão restaurados.</block>
@@ -8606,39 +8584,20 @@
   <block id="a0f3e47cc5179a026d7b861797055f6d" category="list-text">Mapeamento de dispositivo bruto (RDM)</block>
   <block id="da612433b3e7d1bdc94a92a26f362677" category="list-text">LockVault</block>
   <block id="980869fd79cd78a3682752206f149791" category="list-text">Renomeação de snapshots</block>
-  <block id="bc3c828cce582fafd1e35e77b8c84327" category="cell">Nome da porta</block>
-  <block id="f78fb51edae6a69d5e1e911a2b6fc268" category="cell">Números das portas</block>
   <block id="02674a4ef33e11c879283629996c8ff8" category="cell">Direção</block>
   <block id="202ed3792e2cfa7318b12ead83763c37" category="paragraph">8146</block>
   <block id="0e8433f9a404f1f3ba601c14b026d321" category="paragraph">HTTPS</block>
-  <block id="abd4328c725637aabedbd02d3b7ffd40" category="paragraph">Bidirecional</block>
-  <block id="57866de61bc9736856544f9431bab0fc" category="paragraph">Esta porta é usada para comunicação entre o cliente SnapCenter (o usuário SnapCenter) e o servidor SnapCenter e também é usada para comunicação dos hosts plug-in para o servidor SnapCenter.</block>
-  <block id="bb07f54f9658822141c38bac46449ce8" category="paragraph">Você pode personalizar o número da porta.</block>
   <block id="0c0cfd9478c6551fbfe74a7acb6fc037" category="paragraph">8145</block>
-  <block id="bb68b5529560433e58ff13eb45622724" category="paragraph">Esta porta é usada para comunicação entre o servidor SnapCenter e os hosts onde os plug-ins do SnapCenter estão instalados.</block>
   <block id="d627f44819e0cdb235a1ba10dc32df2e" category="paragraph">8154</block>
   <block id="e7c573c14a09b84f6b7782ce3965f335" category="paragraph">5672</block>
   <block id="b136ef5f6a01d816991fe3cf7a6ac763" category="paragraph">TCP</block>
   <block id="16fc18d787294ad5171100e33d05d4e2" category="paragraph">3306</block>
-  <block id="7da8090ec8d5ceac88850953ed8ca77e" category="paragraph">A porta é usada para se comunicar com o banco de dados do repositório do SnapCenter. Você pode criar conexões seguras do servidor SnapCenter para o servidor MySQL. <block ref="cd7568118ad87382648cb2133a315ffd" category="inline-link-macro-rx"></block></block>
-  <block id="a1639b6147c7f85402852464ce33b9ae" category="paragraph">135, 445</block>
-  <block id="5d8dd57144f3173af07b91e57b3e3365" category="paragraph">Esta porta é usada para comunicação entre o servidor SnapCenter e o host no qual o plug-in está sendo instalado. O intervalo de portas dinâmico adicional especificado pela Microsoft também deve estar aberto.</block>
   <block id="b6d767d2f8ed5d21a44b0e5886680cb9" category="paragraph">22</block>
-  <block id="765553e6c7ac8592c389acb9878a050a" category="paragraph">SSH</block>
-  <block id="7c91d399b1b0815caa55eebe8056c2b7" category="paragraph">Unidirecional</block>
-  <block id="64ec1e1554e8fa08090ea258f520c9e9" category="paragraph">Esta porta é usada para comunicação entre o servidor SnapCenter e o host, iniciada do servidor para o host cliente.</block>
-  <block id="39a36a098454e387df2924220bccc000" category="paragraph">Pacote de plug-ins do SnapCenter para Windows, Linux ou AIX</block>
-  <block id="37069e85e2aa11a189d1cd3d878993f0" category="paragraph">Esta porta é usada para comunicação entre SMCore e hosts onde o pacote plug-ins está instalado. Personalizável.</block>
   <block id="617eed14b937d3e2c5cec24f79eb134d" category="paragraph">27216</block>
   <block id="a4300b002bcfb71f291dac175d52df94" category="paragraph">909</block>
   <block id="38f629170ac3ab74b9d6d2cc411c2f3c" category="paragraph">9090</block>
-  <block id="faddd57d1fffbff724d6e92950b8e8c3" category="list-text">443 (HTTPS)</block>
-  <block id="1c6bde00cd912e15a51576cfce7d0f55" category="list-text">80 (HTTP)</block>
   <block id="293c9ea246ff9985dc6f62a650f78986" category="list-text">HTTP</block>
-  <block id="4e364bac618760c41023e54190a70ba0" category="list-text">3instance_number13</block>
-  <block id="c168c4383d3f0e3cae7be4b16b75d74b" category="list-text">3instance_number15</block>
   <block id="2e92962c0b6996add9517e4242ea9bdc" category="paragraph">5432</block>
-  <block id="b8231355e7b2029d105ac5543f0e6aa8" category="paragraph">Esta porta é a porta PostgreSQL padrão usada para comunicação pelo plug-in para PostgreSQL para o cluster PostgreSQL.</block>
   <block id="8c16affd19f6d2610f039e0bf745fe04" category="list-text">.NET Framework 8.0.12 (e todos os patches 8,0.x subsequentes)</block>
   <block id="36ab4d2d051baac565e5a2261da2c98d" category="admonition">O núcleo ASP.NET precisa IIS_IUSRS para acessar o sistema de arquivos temporários no servidor SnapCenter no Windows.</block>
   <block id="de14602aec2aa05e977975d7781f0163" category="paragraph">Para obter informações sobre a lista de permissões, <block ref="d791b2cd4a5fa29c456ec537e56c834d" category="inline-link-macro-rx"></block>consulte .</block>
@@ -9093,8 +9052,6 @@
   <block id="ee1ef6cf0f3971b44eb2abcac958fb8d" category="list-text">Volumes FlexGroup</block>
   <block id="29a720af33d29332fae31060b6910f77" category="list-text">Migração de sistemas de armazenamento ASA, AFF ou FAS para sistemas de armazenamento ASA r2</block>
   <block id="dbc2c133826d732ac86927b2062c928d" category="list-text">Provisionamento secundário do diretório de log do host do plug-in SQL</block>
-  <block id="e29e29246a71235f47845c88c4a61f52" category="paragraph">Esta é uma porta interna usada somente no host do plug-in; nenhuma exceção de firewall é necessária.</block>
-  <block id="225b299c2a6edae75ebfaff049e07f4e" category="paragraph">A comunicação entre o SnapCenter Server e os plug-ins é roteada pela porta 8145.</block>
   <block id="0b30312a6625cb4a7b0de67a44ddd45a" category="summary">Configurar o certificado CA para o serviço SnapCenter IBM Db2Plug-ins no host Linux</block>
   <block id="65acd7dc10bede8dffde6b75a88e10ce" category="summary">Configurar o certificado CA para o serviço SnapCenter MySQL lug-ins no host Linux</block>
   <block id="755c3af5dacbed1425beceef56b811a7" category="paragraph">A NetApp fornece o plug-in de armazenamento para executar operações de proteção de dados do volume de dados no armazenamento ONTAP usando a estrutura de plug-in incorporada ao SnapCenter.</block>
@@ -9112,7 +9069,6 @@
   <block id="89befeb3776cdd11052fa85b6e4f4928" category="list-text">Faça backup de todos os arquivos de configuração do SnapCenter modificados no host do SnapCenter Server ou no host do plug-in.</block>
   <block id="aaac04103c1097d63b5a7be06269c7d9" category="list-text">Se você instalou várias versões do plug-in personalizado no SnapCenter 5.0, antes de atualizar para a versão 6.0 ou posterior, execute os cmdlets do PowerShell para remover todas as versões anteriores do plug-in personalizado (exceto a mais recente) do repositório do SnapCenter (banco de dados NSM).</block>
   <block id="b81129baefdfc97f130bbcee1da98ce6" category="list-text">Correr<block ref="5127bb5818426c9a226f86808b688df6" prefix=" " category="inline-code"></block> e faça login usando as credenciais da função SnapCenterAdmin</block>
-  <block id="e11a306a86d86aaffa2d69ff55fb9302" category="list-text">Correr<block ref="4c7adb4c09f9d1c7b33d1cf906860d34" prefix=" " category="inline-code"></block></block>
   <block id="922142e2126839c9c17b4801781905c0" category="inline-link">Falha na atualização para o SnapCenter 6.0 ou posterior</block>
   <block id="b644e2b1fd194b2e530e570c13e0336d" category="paragraph">Para obter mais informações, consulte <block ref="2f58e6674e7cd1d2be8dd8a7ec9f27f2" category="inline-link-rx"></block> .</block>
   <block id="9593a30d4190c278ff6dcb05dd8f4490" category="list-text">Durante a atualização, o SnapCenter executa um script SQL para atualizar os dados do Exchange no banco de dados NSM, convertendo o DAG e o nome abreviado do host em FQDN. Isso se aplica somente se você usar o SnapCenter Server com o plug-in do Exchange.</block>
@@ -9250,7 +9206,6 @@
   <block id="995c8f79a8e07fbd8d519e45d03d6004" category="paragraph">O NetApp Console, criado com base na base aprimorada e reestruturada do BlueXP , fornece gerenciamento centralizado do armazenamento NetApp e do NetApp Data Services em ambientes locais e na nuvem em nível empresarial, fornecendo insights em tempo real, fluxos de trabalho mais rápidos e administração simplificada, de forma altamente segura e compatível.</block>
   <block id="2ef9d641d45afe99b74ad6f9a9f797ad" category="inline-link-macro">Notas de versão do NetApp Console</block>
   <block id="1e3eeac5409758903bc21870184a640a" category="paragraph">Para obter detalhes sobre o que mudou, consulte o<block ref="06d876b9fcdfcba8772d93beac1ca38b" category="inline-link-macro-rx"></block> .</block>
-  <block id="e6f36a956625505e0a3733e3e0073fa0" category="paragraph">Porta da web do SnapCenter</block>
   <block id="da994c44eacde8f5cafe8883779cb695" category="sidebar">Relatórios técnicos do SnapCenter</block>
   <block id="a5ae087d92fe3db87c6e8de8e579868c" category="paragraph">Para obter as informações mais recentes sobre as versões compatíveis, consulte<block ref="845d98cf9e1414112b381d552d9c8014" category="inline-link-rx"></block>.</block>
   <block id="96210757b8412d030188fecde28ceb9d" category="paragraph">O suporte ao provisionamento e à proteção de dados do SnapCenter está disponível no Windows Server. Para obter as informações mais recentes sobre as versões compatíveis, consulte o <block ref="6c9a8409bf98d8a8939e1ebaf2e43454" category="inline-link-rx"></block>.</block>
@@ -10031,4 +9986,263 @@
   <block id="a83a9a8dd992eb258a6c4abc6c6b2c97" category="paragraph">A versão 6.2.3 do SnapCenter software não apresenta novos recursos ou melhorias.</block>
   <block id="064072d3b881bfbb5d5f6ea225eb8867" category="paragraph">Para atualizar seus hosts para o SnapCenter 6.2.3, consulte *Atualizar Hosts para o SnapCenter 6.2.3* no <block ref="c12c01bc09a3f61e41d7f2a98eb13862" category="inline-link-macro-rx"></block> para obter mais detalhes sobre como atualizar seus hosts.</block>
   <block id="6fc609e22b9ec71526720e491d7f9a37" category="paragraph">Consulte *Atualizar hosts para o SnapCenter 6.2.3* na <block ref="c12c01bc09a3f61e41d7f2a98eb13862" category="inline-link-macro-rx"></block> para obter mais detalhes sobre como atualizar seus hosts para o SnapCenter 6.2.3.</block>
+  <block id="88e2cea2713e39e9f0807851b2b0ae26" category="paragraph">Consulte as informações a seguir para obter as informações mais recentes sobre os requisitos do SnapCenter e as configurações compatíveis:</block>
+  <block id="c12c01bc09a3f61e41d7f2a98eb13862" category="list-text"><block ref="c12c01bc09a3f61e41d7f2a98eb13862" category="inline-link-macro-rx"></block></block>
+  <block id="399bd8e31f57cdc1aac9a44a13524ab0" category="inline-link-macro">SnapCenter Caminho de atualização</block>
+  <block id="b5c00113a1c3294d46bc2cddc16514d6" category="list-text"><block ref="b5c00113a1c3294d46bc2cddc16514d6" category="inline-link-macro-rx"></block></block>
+  <block id="6b0859455ec28f3587ea3954007ce7d7" category="inline-link-macro">Atualizando os hosts para a versão mais recente do SnapCenter</block>
+  <block id="5cc2c9cf723f9c030ee0935b1337ded5" category="list-text"><block ref="5cc2c9cf723f9c030ee0935b1337ded5" category="inline-link-macro-rx"></block></block>
+  <block id="a1d8dea10cdab017f6a1c2d770f6be65" category="list-text">O SUSE Linux Enterprise Server (SLES) 15 SP7</block>
+  <block id="c91e8c6763a921eb764580dc26d685d1" category="admonition">Se você tiver o SnapCenter Server na mesma unidade em que o repositório do SnapCenter está instalado, recomenda-se ter 15 GB.</block>
+  <block id="5547b25f8a3b9fbac53f2af4ca70e69a" category="list-text">Pacote de hospedagem do ASP.NET Core Runtime 10.0.10 (ou posterior)</block>
+  <block id="f215a2665aa7af927ef956b65cff8d31" category="list-text">PowerShell 7.6.4 (ou posterior)</block>
+  <block id="b2ee912b91d69b435159c7c3f6df7f5f" category="cell">Número</block>
+  <block id="c5381dc540506dbb210e2d300554e4cd" category="cell">Firewall</block>
+  <block id="e851b43855409623612d7992444f909b" category="cell">Personalizável</block>
+  <block id="261addf78c7b2c961032b3dd08ba0b1f" category="cell">Propósito</block>
+  <block id="add3094c0a0cc5abe761cdd20b2a4f96" category="paragraph">Web do SnapCenter</block>
+  <block id="512f1cc22c3c85c38e2f820ebba92293" category="paragraph">Entrada para o servidor SnapCenter</block>
+  <block id="8d41be68d0b888b50515906f3d17ac46" category="paragraph">Abrir no servidor SnapCenter</block>
+  <block id="20ba665f00dfa00fec5b6c6441062f96" category="paragraph">Navegador, REST, PowerShell e retornos de chamada do host do plug-in</block>
+  <block id="69ebe06092fb02b1443babe9636e4b34" category="paragraph">SnapCenter comunicação do SMCore</block>
+  <block id="a554621275a769fc7f2a6713da5555cc" category="paragraph">SnapCenter Server para o host de plug-in</block>
+  <block id="32ffc49d3daf33ae3ad7639879cb33a0" category="paragraph">Abra o tráfego de entrada em cada host do plug-in</block>
+  <block id="4174bf6ddd559ed24e8eec840278a30f" category="paragraph">O SnapCenter Server para SMCore (Windows) ou SPL (Linux/AIX)</block>
+  <block id="c3c9f83735d650544bdfe64ecada1acb" category="paragraph">Serviço de agendamento</block>
+  <block id="c8ea7df9ac41bea6b8eb3569fc16690f" category="paragraph">Localhost no SnapCenter Server</block>
+  <block id="f005f4cdd4434498f71939073f39ed22" category="paragraph">Nenhum para autônomo</block>
+  <block id="1e6e8a308b3fb9d3340cb3b6f0fe4b96" category="paragraph">WebApp para a API do agendador local</block>
+  <block id="7eaa993723e57b3bfc99923c196e2e17" category="paragraph">O RabbitMQ</block>
+  <block id="5c1be23fbc03a6e303249941362778d0" category="paragraph">TCP (AMQP)</block>
+  <block id="8cbe14f2b70a92e07763994742cb8df2" category="paragraph">Vinculado a 127.0.0.1</block>
+  <block id="9f587d7946f049d340c39e67e050ce7d" category="paragraph">Agendador e mensagens do SnapCenter</block>
+  <block id="e4c59c81da46b085c9ecc552766fd774" category="paragraph">Repositório MySQL</block>
+  <block id="32829f211abefd3b4206c8794915a973" category="paragraph">TCP (TLS opcional)</block>
+  <block id="67f1029fbaed6c872d39f2bc05f42b44" category="paragraph">SnapCenter Server para MySQL</block>
+  <block id="e476f1960fe2786c17de784e251311f7" category="paragraph">Nenhuma quando o MySQL é local</block>
+  <block id="246f5989d61688567ef3d61eacec97ae" category="paragraph">Não (fixado em 3306)</block>
+  <block id="10907267e6521ac61aac00960f284566" category="paragraph">SnapCenter banco de dados do repositório</block>
+  <block id="d2887e9f03a325ba9670d6c024a13488" category="paragraph">Instalação do plug-in do Windows</block>
+  <block id="0810461768b0cb4a1c0c0e232f919030" category="paragraph">135, 445, 49152–65535</block>
+  <block id="b092013dc52b35bdef5d8a39ca545420" category="paragraph">SnapCenter Server para o host de plug-in do Windows</block>
+  <block id="0862bd3af1d8b2cf1a54cdf4b2612bce" category="paragraph">Entrada no host do plug-in durante a instalação por push</block>
+  <block id="a2278709d5faf9d5cebdd7460d3af41a" category="paragraph">RPC, SMB e intervalo de RPC dinâmico para instalação remota</block>
+  <block id="3d25272beed98be3059a9fb317a5a942" category="paragraph">Instalação do plug-in para Linux ou AIX</block>
+  <block id="82933aa401674435c658303015f85b5e" category="paragraph">SSH (TCP)</block>
+  <block id="06d88d9f3ba5efc7f0ded7f4c9c65314" category="paragraph">SSH de entrada no host do plug-in</block>
+  <block id="620d4cc0b58456bb0eb63a2ee500a2d0" category="paragraph">Somente se a porta SSH for alterada</block>
+  <block id="9820a2544bcd2915d569784c11e98580" category="paragraph">Comandos de instalação por push e de host</block>
+  <block id="a3684897b977a9df99bf11450eb82b68" category="paragraph">Plug-in do Oracle</block>
+  <block id="6f880816e53436461833ebdc2d400269" category="paragraph">Localhost no host do plug-in Oracle</block>
+  <block id="aed38a10aed52b09e784d91ac2c17216" category="paragraph">Registro de objetos remotos OCI-JDBC (não o listener do Oracle na porta 1521)</block>
+  <block id="dc7df37530a1a1f8655e0cc70d6699fa" category="paragraph">Plug-in do Exchange</block>
+  <block id="c6b746a6a22f91963c0285aca4687447" category="paragraph">NET.TCP</block>
+  <block id="ddbaaeb4849f0d48a6904ac8c2b3ea93" category="paragraph">Localhost no host do Exchange</block>
+  <block id="437236b1ef554ac69f282434ba84d4f2" category="paragraph">Serviço do SnapDrive para o provedor VSS da NetApp</block>
+  <block id="6666dcb5492518b80b8273010ebf5440" category="paragraph">NetApp plug-ins suportados (SCC)</block>
+  <block id="507d70e902360330ce5bdb64adc4ccd9" category="paragraph">Localhost no host do plug-in</block>
+  <block id="5ed4f8a4ccdb6656f20750461b58d185" category="paragraph">Processo de SPL para plug-in personalizado local</block>
+  <block id="60dc3b16cd1b81d4b4f68c679b7d7bdd" category="paragraph">Cluster do ONTAP ou SVM</block>
+  <block id="7040aa70fcab708f77518385d367cbdf" category="paragraph">443 (HTTPS), 80 (HTTP)</block>
+  <block id="f5dfc193733c65c77b14fbdb1b72b560" category="paragraph">HTTPS / HTTP</block>
+  <block id="9e117ed080fa8753f6a3e0dabeb2d9b7" category="paragraph">Saída do SnapCenter Server e dos hosts de plug-in do Windows para o LIF de gerenciamento do ONTAP</block>
+  <block id="4c32be4a0b4f48cdd593aef35fd69e44" category="paragraph">Saída</block>
+  <block id="bd87b49b152838b2413bcb7a6bc1d5ac" category="paragraph">Camada de Abstração de Armazenamento (SAL)</block>
+  <block id="99c3422adcc71636c457828dd9605b5c" category="paragraph">Plug-in SAP HANA</block>
+  <block id="6215da76c7b99a57488f24a57ddc9951" category="paragraph">3NN13, 3NN15, 3NN41</block>
+  <block id="d7b1137217221cadb00b885fecea6220" category="paragraph">Host do plug-in para host HANA</block>
+  <block id="85ef9ef5c1d0834333302db785522882" category="paragraph">Entrada no host HANA a partir do host do plug-in</block>
+  <block id="76c24ecd63e805194e953463b9078f19" category="paragraph">Sim, por instância</block>
+  <block id="41244caa0542e2ce1954b6a2a0ae3fb8" category="paragraph">Acesso SQL (consulte a tabela SQL do SAP HANA)</block>
+  <block id="2ebab62c0776e4a8019565cdd921680b" category="paragraph">Plug-in do PostgreSQL</block>
+  <block id="6da3004aa58efd67b0cbd1556532da2c" category="paragraph">Host do plug-in para PostgreSQL</block>
+  <block id="44cafa1af832e721b7d36e35093bf114" category="paragraph">Entrada no host do banco de dados</block>
+  <block id="9581b282e2460e8a7dfa076c912bc1bd" category="paragraph">Conexão do cliente PostgreSQL</block>
+  <block id="4fbbbcdfcdfad5270a20167c67509f0b" category="paragraph">Active Directory</block>
+  <block id="ac15ba81645a33448f9a8b800541ad51" category="paragraph">389, 636</block>
+  <block id="2acd8e389bcde450f80b84ac2555fad5" category="paragraph">TCP (LDAP, LDAPS)</block>
+  <block id="35dd314f3bf722dc0da7dc91537ca5f8" category="paragraph">O SnapCenter Server para o controlador de domínio</block>
+  <block id="336d5ebc5436534e61d16e63ddfca327" category="paragraph">-</block>
+  <block id="8b66f9358258abdc2c44bd4640432b91" category="paragraph">Autenticação de domínio</block>
+  <block id="95791e38270e203a3ab47817f7e0fa10" category="paragraph">Web interna do Linux SnapCenter</block>
+  <block id="516b38afeee70474b04881a633728b15" category="paragraph">8147</block>
+  <block id="f8ec948d9499e6eafeb11fa1937f9270" category="paragraph">Localhost no Linux SnapCenter Server</block>
+  <block id="9f09ec051ee52b291cda069571ca3866" category="paragraph">Porta interna do WebApp (8146 permanece externa)</block>
+  <block id="15ec72da8cc048776695f4d92c34e236" category="paragraph">Linux SPL quando o SMCore também está presente</block>
+  <block id="0a7d7a81e8e3a20e4c34748e98ef45f6" category="paragraph">9091</block>
+  <block id="f034603b7ea6feda58a120e710f6d477" category="paragraph">SnapCenter Server para esse host Linux</block>
+  <block id="2b5bda5ff91cbadf3b506e0282276e5b" category="paragraph">Comunicação SPL quando o SMCore está presente</block>
+  <block id="f218ccd27c819063b8881edc21d2b59a" category="section-title">Portas SQL do SAP HANA (conexões de cliente, instância NN)</block>
+  <block id="04a4eac3c6c3d3b3844272c85de55e50" category="cell">Padrão de porta</block>
+  <block id="6c5c56439cf330f6dcf5013f4de1f440" category="cell">Instância 00</block>
+  <block id="995377911599cfd18f082e71a6da2aa9" category="cell">Instância 01</block>
+  <block id="b7aec7c8a1f5f2f97c40b7ad43adfab5" category="paragraph">SYSTEMDB (multitenant)</block>
+  <block id="45f8827ebeb142cdae8af85881797f07" category="paragraph">3NN13</block>
+  <block id="987abbb401850a3f9d10dc85a625c0c9" category="paragraph">30013</block>
+  <block id="14b9130e6dbe8185cb68fa211921a335" category="paragraph">30113</block>
+  <block id="2bb144858b447c8bc8a92153de632d20" category="paragraph">Primeiro locatário, ou banco de dados de contêiner único</block>
+  <block id="28a872becf7e970dfaceb5efcd2905b2" category="paragraph">3NN15</block>
+  <block id="1772d7476f7f38debfcd459a8489217f" category="paragraph">30015</block>
+  <block id="7d822b455dfe04415f0798e0d2105a13" category="paragraph">30115</block>
+  <block id="45b9aa8d2d4682db046ff6f2eeae2e8f" category="paragraph">Segundo locatário</block>
+  <block id="8205a9492350b047225fc25bcd78b18b" category="paragraph">3NN41</block>
+  <block id="a83d567f09e542dbe66a7e1a9430504a" category="paragraph">30041</block>
+  <block id="55dfcb38698ba26c504d3c3db37e50a9" category="paragraph">30141</block>
+  <block id="dcf03b458a9cf216296efe59e9d1f124" category="paragraph">Cada tenant adicional</block>
+  <block id="646b8cdbe64ecb20c15dc7ec5e87a22a" category="paragraph">Porta anterior + 3</block>
+  <block id="4b453f6f4a1298fe769e0c735da3e3d6" category="paragraph">30044, 30047, …</block>
+  <block id="01b7b9d362e6b6b3e5f90278a2520d91" category="paragraph">30144, 30147, …</block>
+  <block id="4f5325f688d426b4bb5db75e84092d60" category="section-title">Portas de replicação do sistema SAP HANA (HSR), instância NN</block>
+  <block id="8363eca16d0b222666a3d32338cd0051" category="paragraph">4NN00–4NN99</block>
+  <block id="6a3d75474965bd4e7417907d1d0425ef" category="paragraph">Host primário ↔ host secundário</block>
+  <block id="24d4f2104befaad447bfb6e092269bd0" category="paragraph">Faixa completa reservada para HSR. Deve estar livre em ambos os locais.</block>
+  <block id="b0246353c1bfe9ce621808fa19ff0394" category="paragraph">4NN01</block>
+  <block id="2f3b538b8c606309056d896c449f0afd" category="paragraph">Primário → secundário</block>
+  <block id="ab1927065045cf83b964b0d611e77acf" category="paragraph">Envio de log e dados (multilocatário)</block>
+  <block id="4357d49d58162e9912c748758cdfd44b" category="paragraph">4NN02</block>
+  <block id="a0972c18c43153dae33bab27fe07df7d" category="paragraph">Primário ↔ secundário</block>
+  <block id="92d871d63afcefd17b521ccca417c70c" category="paragraph">Metadados não criptografados. Usado por<block ref="8d856fc14e7b8d0d1a4f309acc6ea3a4" prefix=" " category="inline-code"></block>.</block>
+  <block id="e2fb05aef795e64aebc95a2facbaa070" category="paragraph">4NN06</block>
+  <block id="b27c2906ee9c6397de7a511421f7e6c0" category="paragraph">Metadados criptografados</block>
+  <block id="85051c33f35f85fed9ac487c13998164" category="list-text">O deslocamento padrão da porta de replicação para sistemas multitenant é 10000.</block>
+  <block id="2a3e268ed4d84d82c41642c2e92bb936" category="list-text">Um sistema convertido de contêiner único mantém o deslocamento 100, portanto a instância NN+1 deve estar livre em ambos os sites.</block>
+  <block id="6defc68917505518d8717d14a967d7cc" category="list-text">Nenhuma aplicação deve estar conectada ao banco de dados. O SnapCenter verifica se há conexões e interrompe a operação de restauração caso exista alguma.</block>
+  <block id="34184a5ba2beb2758459152f80bdc626" category="list-text">Nenhuma aplicação deve estar conectada ao banco de dados. O SnapCenter verifica se há conexões e interrompe a restauração caso exista alguma.</block>
+  <block id="98b82e776b09757411919bb9a6f56b02" category="list-text">Localização padrão no host Windows:<block ref="511c5c3fc216e319f742dfde6c03e1d8" prefix=" " category="inline-code"></block></block>
+  <block id="aa13e5b2c1f5bb41b918c26e54dbc17f" category="list-text">Localização padrão no host Linux:<block ref="91d372f85b001dba79ebc4129e5acd32" prefix=" " category="inline-code"></block></block>
+  <block id="703903693011222dbab2e578509f7b4c" category="list-text">Quando você seleciona Recurso completo, o SnapCenter restaura o banco de dados usando o Single File SnapRestore (SFSR). Ele não reverte o volume, e a reversão de volume não é oferecida para recursos Db2 descobertos automaticamente. A tabela descreve o que é restaurado para cada tipo de armazenamento.</block>
+  <block id="24a99207770256d18686751d28bfb45c" category="list-text">Os arquivos de dados são os arquivos nos caminhos de storage de banco de dados, nos contêineres de tablespace, no diretório local do banco de dados e no caminho do banco de dados. O caminho do log ativo, o diretório base da instância e os caminhos do log de arquivamento são excluídos.</block>
+  <block id="5fcad56cba9b8a827adcc2112f00ba8d" category="list-text">O SnapCenter não executa o comando Db2<block ref="036f908691f2fc64aacbcdfe855afcfb" prefix=" " category="inline-code"></block> após uma restauração, e a recuperação automática não é suportada. Para bancos de dados com registro em arquivo, execute <block ref="036f908691f2fc64aacbcdfe855afcfb" prefix=" " category="inline-code"></block> manualmente após a conclusão da restauração.</block>
+  <block id="45ef6c42eba564cbbc8097ace76b8537" category="list-text">Ao restaurar de um backup secundário (espelhado ou em cofre), o SnapCenter usa uma restauração do SnapMirror dos mesmos arquivos (NAS) ou LUNs (SAN).</block>
+  <block id="87e675284d9964dc1ff84e30ef686299" category="paragraph">A tabela a seguir descreve como o SnapCenter realiza uma restauração completa de um recurso descoberto automaticamente, com base no tipo de armazenamento.</block>
+  <block id="c07ee5debf5f3a3fef16c1ee5e8e4942" category="paragraph">NAS</block>
+  <block id="6e99aba7024ba975e389a4c4ba4622b3" category="paragraph">O SFSR abrange somente os arquivos de dados Db2 gravados. A reversão de volume não é utilizada. Os logs online (ativos) e os logs arquivados do Db2 não são restaurados, portanto as transações gravadas após o backup permanecem disponíveis para roll forward.</block>
+  <block id="62a0282d39568be094470486eaf70c4f" category="paragraph">SAN</block>
+  <block id="cd43f3d40e807e276915a400f0b21b6c" category="paragraph">SFSR de LUNs inteiras: cada LUN por trás de um sistema de arquivos que contém arquivos de dados. Tudo o mais nessas LUNs também é restaurado, incluindo arquivos de log que compartilham uma LUN com dados. Um sistema de arquivos que contém apenas arquivos de log ou de arquivamento não é restaurado.</block>
+  <block id="3dad11a17371dc57e0a5c59d0a10dc08" category="paragraph">Para o ONTAP 9.12.1 e versões anteriores, os clones criados a partir de snapshots do SnapLock Vault como parte de uma restauração herdam o tempo de expiração do SnapLock Vault. Após o tempo de expiração do SnapLock passar, o administrador de storage deve limpar manualmente os clones.</block>
+  <block id="5cf27ba0aea3d172215fd24986dd9cf4" category="paragraph">Se o recurso não estiver protegido,<block ref="4aa6066b3ed6d1b995450c6c7ad4a3d8" prefix=" " category="inline-code"></block> será exibido na coluna Status geral. Isso pode significar que o recurso não está protegido ou que o backup do recurso foi feito por outro usuário.</block>
+  <block id="6b1eefdbadb10959dc2e93772a7c6fa7" category="list-text">Na página Escopo de Restauração, selecione *Recurso Completo* para restaurar os arquivos de dados gravados (NAS) ou os LUNs (SAN) do banco de dados Db2.</block>
+  <block id="99afd515eb33d890d12eada7b08e0ced" category="list-text">Na página de pré-operações, insira os comandos de pré-restauração a serem executados antes da tarefa de restauração. O campo de comando de desmontagem não é exibido para recursos descobertos automaticamente. Esta etapa é opcional.</block>
+  <block id="6273773fb93133849366bb986c5daef2" category="list-text">Na página Pós-operações, insira os comandos pós-restauração a serem executados após a tarefa de restauração. O campo de comando de montagem não é exibido para recursos descobertos automaticamente. Esta etapa é opcional.</block>
+  <block id="15a3385230a20883f39993aab5f5e53e" category="list-text">O *registro de arquivamento* SnapCenter inicializa o banco de dados como<block ref="72a92ae9c1d172cdda196686278fbfc6" prefix=" " category="inline-code"></block> e o mantém no estado<block ref="8c9160eca049cfed45d6d2beb9eb6ba9" prefix=" " category="inline-code"></block>. O SnapCenter verifica o status de rollforward após a inicialização. Se o status não for nem<block ref="8c9160eca049cfed45d6d2beb9eb6ba9" prefix=" " category="inline-code"></block> nem<block ref="168e7e479deb402a672eed4f81e18609" prefix=" " category="inline-code"></block>, a tarefa de restauração falhará. Execute<block ref="72de893119059000c1c62b0818e118af" prefix=" " category="inline-code"></block> ou até um ponto específico no tempo manualmente. No NAS, os logs não são sobrescritos, portanto você pode fazer rollforward até o final dos logs.</block>
+  <block id="3ad4d769ad183f54589adeb868373586" category="list-text">*O registro circular* SnapCenter inicializa o banco de dados como<block ref="46b8744c6bc840d2cb241fa165f3e204" prefix=" " category="inline-code"></block> e não é necessário nenhum roll forward.</block>
+  <block id="ffeeeafcae8bb9685c5f1d82543d38a8" category="list-text">Para recursos adicionados manualmente, o SnapCenter não executa nenhum comando Db2 durante a restauração. Ele não verifica conexões com o banco de dados nem executa<block ref="036f908691f2fc64aacbcdfe855afcfb" prefix=" " category="inline-code"></block>.</block>
+  <block id="d342fb65d6cc8a222ea2a861ba894f77" category="list-text">A reversão de volume é usada apenas para restaurações a partir de backups primários. Em hosts Linux e AIX, quando você restaura recursos SAN a partir de um backup secundário (espelhado ou em cofre), o SnapCenter usa uma restauração do SnapMirror dos LUNs.</block>
+  <block id="e897c97a261ac90b61242b8bf9750afa" category="paragraph">A tabela a seguir descreve como o SnapCenter realiza uma restauração completa de um recurso adicionado manualmente a partir de um backup primário, com base no tipo de armazenamento.</block>
+  <block id="0ab7024f7e9d2c84d9d08a5968bdd048" category="paragraph">Reversão de volume (volume SnapRestore), porque o SnapCenter não conhece os arquivos no volume.</block>
+  <block id="1c1e3997ce0b467fead6d0471ab48b08" category="paragraph">SFSR de LUNs inteiras. Qualquer outro dado presente nessas LUNs também é restaurado.</block>
+  <block id="088c4f2668990e38b1166bbc5ce5026c" category="list-text">Na página Restore Scope, selecione *Complete Resource* para restaurar todos os volumes de dados configurados (NAS) ou LUNs (SAN) do banco de dados Db2.</block>
+  <block id="d87588f15e5d493a11b6223302a4c7cf" category="paragraph">Se o recurso contiver volumes ou qtrees, os snapshots criados após o snapshot selecionado para restauração nesses volumes ou qtrees serão excluídos e não poderão ser recuperados. Além disso, se qualquer outro recurso estiver hospedado nos mesmos volumes ou qtrees, esse recurso também será excluído.</block>
+  <block id="7cd525f548c14ec0a0d1621cc407685d" category="list-text">Selecione os volumes, qtrees ou LUNs que deseja restaurar.</block>
+  <block id="1c2e3a6b97aafddbd83d9e569fccca28" category="paragraph">O SnapCenter não inicializa o banco de dados restaurado nem executa um roll forward para recursos adicionados manualmente.</block>
+  <block id="6444a5cd1c34698c329d8053b998f60a" category="summary">As notas de atualização descrevem os novos requisitos e as alterações de suporte entre a última versão do produto e esta, incluindo quaisquer recursos descontinuados. Analise essas informações cuidadosamente antes de atualizar para a nova versão.</block>
+  <block id="1d5c7cdcb8cf182d3112b031c2e9011b" category="doc">Atualize os hosts para a versão mais recente do SnapCenter</block>
+  <block id="03dab3d4997e8be7b6b410123fd6c057" category="paragraph">O SnapCenter 6.2.3 requer uma versão mais recente do Java, do .NET e do PowerShell no SnapCenter Server e em todos os hosts cujos plug-ins serão atualizados. Instale essas versões primeiro e mantenha as versões existentes no local. Remova versões mais antigas do Java ou do .NET somente depois que o SnapCenter Server e todos os plug-ins nesse host tiverem sido atualizados com sucesso.</block>
+  <block id="aa966aab59ffcf4e0040432864c271f9" category="paragraph">Manter as versões anteriores do Java e do .NET instaladas ao lado das novas versões não afeta o SnapCenter, desde que<block ref="9687b2072b5af8d9d6bfee01412a8ab8" prefix=" " category="inline-code"></block> aponte para o Java 17.</block>
+  <block id="9885ab87d8cc7846a72a733f0490b11e" category="inline-link-macro">SnapCenter notas de atualização</block>
+  <block id="5c23ad9f97e15ffb4ccc4ebb63c7d2b3" category="list-text">Antes de alterar os pré-requisitos, revise <block ref="343d772867902e685fb23a548c42c00a" category="inline-link-macro-rx"></block> e confirme o caminho de atualização compatível. Se você estiver executando o SnapCenter 6.0 ou anterior, primeiro atualize para 6.1P3 antes de seguir este procedimento.</block>
+  <block id="8c9963c2cd7fab68a34ee4c78cecdb3d" category="list-text">Leia as notas de lançamento do SnapCenter 6.2.3 e confirme as versões exatas do Java, do .NET e do PowerShell necessárias para o seu Server e seus hosts de plug-in.</block>
+  <block id="52091dd9676234ef5647cd5688dd0d06" category="list-text">Anote todos os hosts que serão atualizados, incluindo o SnapCenter Server e cada host de plug-in do Windows ou Linux.</block>
+  <block id="2117900ed4716c3898ff81e09c27615d" category="list-text">Agende uma janela de manutenção. Suspenda ou conclua os trabalhos de backup, restauração, clonagem e verificação em execução antes de alterar os pré-requisitos ou iniciar a atualização.</block>
+  <block id="798c6409965a137fb881c8602155488c" category="list-text">Faça backup do repositório do SnapCenter e confirme se você pode restaurá-lo. Registre a versão atual do servidor SnapCenter e a versão do plug-in em cada host.</block>
+  <block id="ff9ed5ce6aa660fa7e224bb34e32ec73" category="list-text">Confirme se a conta usada para a atualização pode definir variáveis de ambiente do sistema e instalar software em cada host.</block>
+  <block id="c8228511ec31e19a22483241ba433ff2" category="section-title">Instale os runtimes necessários</block>
+  <block id="664243aba0ddc092e9156c2d5fdf2227" category="paragraph">Instale as novas versões no SnapCenter Server e em cada host de plug-in antes de atualizar qualquer plug-in. Mantenha as versões atuais do Java e do .NET instaladas.</block>
+  <block id="48a8bdd05c843c0e7162faea11a365be" category="list-text">Instale a versão do Java 17 exigida pelo SnapCenter 6.2.3.</block>
+  <block id="ac53d008bb4a63eb22c780c71952a3e9" category="list-text">Instale o pacote de hospedagem .NET ou ASP.NET Core necessário para o host em questão.</block>
+  <block id="c00d205917f1a1c4f2f15e6e6ce63e7e" category="list-text">Instale a versão 7 necessária do PowerShell para o host aplicável. O PowerShell 7 é instalado em paralelo com o Windows PowerShell 5.1.</block>
+  <block id="d2dccff5091f47aad21f28c9a47cf75b" category="list-text">Conclua os instaladores e permita quaisquer reinicializações solicitadas. Se for necessária uma reinicialização, reinicie o host antes de continuar.</block>
+  <block id="41bd7bb95fa32bd7fe160dfaa945f511" category="section-title">Aponte JAVA_HOME para Java 17</block>
+  <block id="454784dc82eb06ee6d7bd7446dff5817" category="paragraph">A instalação do Java 17 não configura automaticamente o SnapCenter para usá-lo. Se uma versão anterior do Java ainda estiver instalada, você deve definir explicitamente<block ref="9687b2072b5af8d9d6bfee01412a8ab8" prefix=" " category="inline-code"></block> como uma variável de ambiente do sistema para que o SnapCenter use o Java 17.</block>
+  <block id="786ff8d593f8260682a9ee8d0739a6f9" category="list-text">Defina<block ref="9687b2072b5af8d9d6bfee01412a8ab8" prefix=" " category="inline-code"></block> como uma variável de ambiente do sistema para que os serviços do SnapCenter a reconheçam. Uma variável restrita ao usuário não é suficiente.</block>
+  <block id="02d8693b8c802c00af4f78808ef1bf18" category="list-text">Defina o valor como o diretório de instalação do Java 17. Use o diretório base, não a<block ref="c1111bd512b29e821b120b86446026b8" prefix=" " category="inline-code"></block> pasta.</block>
+  <block id="bfce54a4b28e193e321c12c665537969" category="list-text">. Nos hosts de plug-in Linux, defina o mesmo<block ref="9687b2072b5af8d9d6bfee01412a8ab8" prefix=" " category="inline-code"></block> em todo o sistema para o diretório base do Java 17. Se<block ref="67fd6626746698a2f1cbe30c8529092f" prefix=" " category="inline-code"></block> estiver configurado em<block ref="a2571c15ba964fcf620620cab9968093" prefix=" " category="inline-code"></block>, atualize também o<block ref="9687b2072b5af8d9d6bfee01412a8ab8" prefix=" " category="inline-code"></block> desse arquivo para o diretório do Java 17. Após reiniciar o SPL, verifique se o caminho do Java configurado aponta para o Java 17 antes de remover o runtime antigo.</block>
+  <block id="c0c9094ff56f0df08cfc22ce3bf8744c" category="list-text">Certifique-se de que o sistema<block ref="5ffb5f0d0de78321df46fc7c93ca64a3" prefix=" " category="inline-code"></block> inclua<block ref="2d74be0b7ff22584250ae9429ccc097d" prefix=" " category="inline-code"></block> (Windows) ou<block ref="acb8c1c0d5ce99aa9573a051d70a5dce" prefix=" " category="inline-code"></block> (Linux).</block>
+  <block id="ff561362627832cded420b5f0f740985" category="list-text">Abra um novo prompt de comando ou faça login novamente, para que as variáveis atualizadas sejam carregadas. Na nova sessão, confirme o seguinte:</block>
+  <block id="9d959c58b6af4afdb4e8513797730471" category="list-text"><block ref="5d7f69486483ec9123c78fb391309819" prefix="" category="inline-code"></block> mostra Java 17</block>
+  <block id="f5de5c3ce3e9c3f5307acf1bdb0f7709" category="list-text"><block ref="817de86f7778a1c324a9feac13f6a3b4" prefix="" category="inline-code"></block> (Windows) ou<block ref="8495bac536b4851cd23a13ac21f76d7f" prefix=" " category="inline-code"></block> (Linux) mostra o diretório do Java 17</block>
+  <block id="7f5636d1b22cfae5455cecd06312c354" category="list-text">Confirme o pacote de hospedagem .NET e as versões do PowerShell com os comandos apropriados para esses instaladores (por exemplo,<block ref="4a34b65170bef7a6295e1e1a3cf81c99" prefix=" " category="inline-code"></block> e <block ref="14723a6ed1d275d4db2ce5d528acf6e3" prefix=" " category="inline-code"></block>).</block>
+  <block id="76818f2b4d7d65e4b0ddd8e2d266e10d" category="list-text">Reinicie os serviços do SnapCenter ou reinicie o host após alterar<block ref="9687b2072b5af8d9d6bfee01412a8ab8" prefix=" " category="inline-code"></block>, para que os serviços usem o novo valor. Faça isso antes de iniciar a atualização do plug-in.</block>
+  <block id="fd816ead8beec40c52865f2fba8c39d4" category="section-title">Atualize o SnapCenter e depois os plug-ins</block>
+  <block id="77272487d5f9c69c9b28053bb35feee9" category="list-text">Atualize o servidor do SnapCenter para 6.2.3 e confirme se o servidor está em funcionamento e se a interface da Web está disponível.</block>
+  <block id="e757b127c5b16b8398512d0c87afe4f1" category="list-text">No servidor do SnapCenter, atualize os plug-ins em cada host. Aguarde até que cada tarefa de atualização de plug-in seja concluída com êxito no monitor de tarefas.</block>
+  <block id="0885c1a6360ca5c613e39c41bf155ce0" category="list-text">Confirme se cada host exibe a versão 6.2.3 do plug-in e se a conexão do host está ativa.</block>
+  <block id="ca33b99f5ef5c505dacf25ef4ed2cef3" category="list-text">Execute uma operação simples em um recurso representativo (por exemplo, uma descoberta ou um pequeno backup) antes de remover qualquer runtime antigo.</block>
+  <block id="762afebef2e27e357bc6d5bd2bae1e16" category="section-title">Remova as versões antigas do Java e do .NET somente após a conclusão da atualização</block>
+  <block id="e35539ec934f05beb2366c44f5717be8" category="list-text">Desinstale uma versão anterior do Java ou do .NET somente depois que ambas as condições a seguir forem verdadeiras para esse host:</block>
+  <block id="e480779a885321f773bb934a60da1e77" category="list-text">O servidor do SnapCenter está na versão 6.2.3.</block>
+  <block id="524ba29e35b7b2819effaf37908f302d" category="list-text">Todos os plug-ins do SnapCenter nesse host foram atualizados, e o trabalho de atualização foi concluído com sucesso.</block>
+  <block id="beb24ef57dab72f6d8c9ec579a416ebf" category="paragraph">Remover o Java ou o .NET antes da atualização dos plug-ins pode fazer com que a atualização do plug-in falhe ou tornar a instalação do plug-in inutilizável.</block>
+  <block id="b21f9a199ca3866e36d275d35dc4968c" category="list-text">Após uma atualização bem-sucedida, você pode:</block>
+  <block id="cd76f71e33693a6b11c8477941616056" category="list-text">Mantenha as versões anteriores do Java e do .NET instaladas. Instalações lado a lado não afetam o SnapCenter enquanto <block ref="9687b2072b5af8d9d6bfee01412a8ab8" prefix=" " category="inline-code"></block>aponta para o Java 17.</block>
+  <block id="d492ca022afe06920d77d52094d30600" category="list-text">Desinstale as versões anteriores do Java e do .NET se nenhum outro aplicativo no host precisar deles.</block>
+  <block id="864a8bb0d39d7962a89fd319f93f206e" category="list-text">Se você desinstalar a versão antiga do Java:</block>
+  <block id="7ff746320fdf9b66002f903a5f4abbad" category="list-text">Confirme se <block ref="9687b2072b5af8d9d6bfee01412a8ab8" prefix=" " category="inline-code"></block> e <block ref="5ffb5f0d0de78321df46fc7c93ca64a3" prefix=" " category="inline-code"></block> apontam para o Java 17.</block>
+  <block id="4a4d3a755fb92ccd577aeb8e4a05c9f4" category="list-text">Abra uma nova sessão e confirme<block ref="5d7f69486483ec9123c78fb391309819" prefix=" " category="inline-code"></block> que mostra o Java 17.</block>
+  <block id="9262d04d84f11018853ee909c87d7560" category="list-text">Reinicie os serviços do SnapCenter ou o host e confirme se o host e os plug-ins ainda estão em execução.</block>
+  <block id="3b2fa92c5d8508f06b372f44e4bd2a72" category="list-text">Executar<block ref="e1d13fb4d5618327c70e64736001f7a7" prefix=" " category="inline-code"></block></block>
+  <block id="59f1970a8d897357b7a0ca480c8b9bcc" category="summary">Atualize os plug-ins do SnapCenter a partir do SnapCenter, ou atualize apenas os componentes Java, .NET ou PowerShell nos hosts de plug-in sem alterar a versão do plug-in.</block>
+  <block id="2600faca45dc4d78ace476526c7099bc" category="doc">Atualize os plug-ins e hosts do SnapCenter</block>
+  <block id="17a283fddf071ba7e583e3e84fbd2688" category="paragraph">Você pode atualizar os plug-ins do SnapCenter a partir do SnapCenter, ou pode atualizar apenas os componentes Java, .NET ou PowerShell em um host sem alterar a versão do plug-in. Escolha a opção que melhor se adapta ao seu ambiente e coloque os hosts em modo de manutenção antes de começar.</block>
+  <block id="d89ac3d097eef8405acf23c4a87c29b1" category="cell">Quando usar</block>
+  <block id="071005ebf026a42be5ab8b09eac8078a" category="cell">Você interrompe e inicia os serviços manualmente?</block>
+  <block id="128c221162f6d017ffd6bee33415b427" category="cell">Atualização de plug-in de SnapCenter</block>
+  <block id="53d66e95ae3a743ae65d6e59fd6e00d9" category="cell">Você atualiza o plug-in usando a interface de usuário do SnapCenter.</block>
+  <block id="3697ea5fde4e3ccd25964a5c6d8b6aef" category="cell">Não. O SnapCenter interrompe e reinicia os serviços.</block>
+  <block id="7711479995a4b3847a5dfed07850445d" category="cell">Atualização somente de componentes</block>
+  <block id="1f3a2e725378ac4d923f5ba60c8c7c94" category="cell">Você altera apenas o Java, o .NET ou PowerShell (por exemplo, para corrigir uma CVE). A versão do plug-in permanece a mesma.</block>
+  <block id="20de22acd37747e56d4f3895fcab05ad" category="cell">Sim. Você precisa parar e iniciar os serviços.</block>
+  <block id="1e71e13447a0ec76c5939fad6edb62d1" category="admonition">Mantenha as versões antigas do Java, do .NET e do PowerShell instaladas até verificar se o host está funcionando corretamente com as novas versões.</block>
+  <block id="30c43ff7a87c7f53982a95048633830b" category="list-text">Coloque todos os hosts afetados em modo de manutenção.</block>
+  <block id="126079cdfbd7700a4d416fdae6bcdc7a" category="list-text">Prepare os pré-requisitos antes da atualização do plug-in (instale em paralelo; não remova a versão antiga ainda):</block>
+  <block id="60e1a32f311ac4471140a3724dcfaf15" category="list-text">Java 17: configure<block ref="9687b2072b5af8d9d6bfee01412a8ab8" prefix=" " category="inline-code"></block> para Java 17; verifique se o comando<block ref="5d7f69486483ec9123c78fb391309819" prefix=" " category="inline-code"></block> mostra a versão como 17 (No Windows, se o padrão do registro ainda for Java 11, a atualização poderá falhar mesmo com o Java 17 instalado.)</block>
+  <block id="dc185c419beeb3d8e580c1c3821e49e0" category="list-text">.NET andPowerShell conforme exigido pela sua versão do SnapCenter.</block>
+  <block id="aaf604df2f9a8f107f38e03b6521e9e1" category="list-text">No SnapCenter, atualize o plug-in no host.</block>
+  <block id="d5310d8e04afe6f1a473262e4630999c" category="list-text">Confirme se o host e os serviços estão em bom estado no SnapCenter.</block>
+  <block id="b32e387973c9eeedae946174f392ecca" category="list-text">Desinstale as versões mais antigas do Java, do .NET e do PowerShell, caso nenhum outro aplicativo no host exija seu uso.</block>
+  <block id="f06e371a6d09e22525cf863d4ddcbf6f" category="list-text">Retire os hosts do modo de manutenção.</block>
+  <block id="598be1aa0cbab0d820664eac0f68e415" category="list-text">Você não precisa parar manualmente o SnapCenter Plug-in Loader (SPL), o SnapCenter Plug-in Creator (SCC) ou os serviços <block ref="18f822cb4ac51296ad9cf971966d1680" prefix=" " category="inline-code"></block>, nem usar <block ref="38454b595d69ee95240504d774a77950" prefix=" " category="inline-code"></block>.</block>
+  <block id="939adfe9027ea6b0fc568dc7fc5fcdd8" category="list-text">A atualização do plug-in do SnapCenter interrompe e inicia os serviços para você.</block>
+  <block id="38041b2bbcc4047ec002700a946bcc94" category="list-text">Se o host não estiver preparado corretamente (por exemplo, versão incorreta do Java ou<block ref="9687b2072b5af8d9d6bfee01412a8ab8" prefix=" " category="inline-code"></block>), a atualização poderá falhar ou os serviços poderão não iniciar após a atualização.</block>
+  <block id="735ec8d3bd138344d8a6fc209799fbd8" category="section-title">Atualização apenas de componentes (sem atualização do plug-in)</block>
+  <block id="dbe5322ab5460a0de12a972e8b9a8eb0" category="inline-xref">Interrompa os serviços antes da atualização</block>
+  <block id="5a8b4adf5df57dcec12e6d2000ed9736" category="list-text">Pare os serviços do plug-in do SnapCenter conforme descrito em <block ref="2e1d8f7409435321e19bf76493a31c65" category="inline-xref-macro-rx"></block>.</block>
+  <block id="3be908dcbb726b77cc2296a196a40047" category="list-text">Limpe os processos obsoletos caso o processo de parada não os tenha eliminado.</block>
+  <block id="f3b3edfa44d13727326a0af160424c47" category="list-text">Instale as novas versões do Java, .NET e PowerShell e atualize a configuração conforme necessário (por exemplo, defina<block ref="9687b2072b5af8d9d6bfee01412a8ab8" prefix=" " category="inline-code"></block>).</block>
+  <block id="7323dc12a1baf493a503a02d36d29ee7" category="inline-xref">Inicie os serviços após a atualização</block>
+  <block id="4a429e341e07436c9750af4ee121b83e" category="list-text">Inicie os serviços de plug-in do SnapCenter conforme descrito em <block ref="ad1e8d7f32fd86caba8bdcc70494b3bd" category="inline-xref-macro-rx"></block>.</block>
+  <block id="71f96ec21180c55874e5c8c91bb41b29" category="list-text">Confirme o status do host e os serviços em SnapCenter.</block>
+  <block id="99985a97ec24a95d68c499358f04e332" category="paragraph">Interrompa os serviços de plug-in do SnapCenter no host antes de instalar as novas versões do Java, do .NET ou do PowerShell.</block>
+  <block id="4937a0e1c0fabc4ca77c693867731b33" category="list-title">Etapas para hosts Linux e AIX</block>
+  <block id="a49ffeffe2de7fe4ff6c9c6647cc9dae" category="list-text">Execute os seguintes comandos no host do plug-in:</block>
+  <block id="8b8bde2284f597ece28d2759da23f417" category="list-text"><block ref="1f078f96cea31a6759c1846af15d3d8d" prefix="" category="inline-code"></block></block>
+  <block id="efb5e12d5fca520a10e9059df526f1c1" category="list-text"><block ref="74dc2fa4ba2ef27f19badbdc31b37c14" prefix="" category="inline-code"></block></block>
+  <block id="084c9a3147b1118399015b356fb20004" category="list-text">Verifique se há processos restantes do SnapCenter executando <block ref="7dcf7f278a1d9db8f813989cd06422fd" prefix=" " category="inline-code"></block>.</block>
+  <block id="2f9aa320c423bd40f1a08e8b1b328835" category="list-text">Se ainda existirem processos obsoletos, execute os seguintes comandos:</block>
+  <block id="d29262a2f1cdda9b52f5ac835a1f0fb1" category="list-text"><block ref="6aa2e992d618c1b783590ce1f8eab86c" prefix="" category="inline-code"></block></block>
+  <block id="58f1babc11c5eed84fd2f45438ade90d" category="list-text"><block ref="5c808eac0030588ca9814882db082da1" prefix="" category="inline-code"></block></block>
+  <block id="3ef82bc5b15503bb3819af4b142e5836" category="list-text"><block ref="f3c68967ea6a068448d9d5fd80aa945c" prefix="" category="inline-code"></block></block>
+  <block id="195b80aa8908c4dd4182feb97922f1ce" category="list-text">Execute <block ref="7dcf7f278a1d9db8f813989cd06422fd" prefix=" " category="inline-code"></block> novamente para confirmar que não restam processos do SnapCenter antes de continuar.</block>
+  <block id="2f8f086f0313278bab65d50853ce0452" category="list-title">Etapas para hosts do Windows</block>
+  <block id="d1c3713af2c3ba9e9d6e40a73f4cf6d4" category="list-text">No PowerShell no host do plug-in, execute<block ref="c16dd7c6f043e2672cf87a673ee60f66" prefix=" " category="inline-code"></block>.</block>
+  <block id="9099a8a88fa42ff5cfbabc95bc87756c" category="list-text">Confirme se o serviço está parado.</block>
+  <block id="baf4df4e9fd2bfafece0aedbf285aa87" category="list-text">Antes de continuar, encerre todos os processos Java e de agente restantes.</block>
+  <block id="745e8103e0dc12fa740e7724da222606" category="paragraph">Após instalar e configurar as novas versões do Java, .NET ou PowerShell, inicie os serviços de plug-in do SnapCenter no host.</block>
+  <block id="36a8f7df592e7ccdd1ad8ef4a4c21cb4" category="list-text"><block ref="86259fd6144ebe11c219344510b5595d" prefix="" category="inline-code"></block></block>
+  <block id="a89322233b692d63beaf327c1a6f3ebe" category="list-text"><block ref="14e623426a42ebe39f17a8023ca9d17a" prefix="" category="inline-code"></block></block>
+  <block id="b8ca182feb379a62e329c980037908f0" category="list-text">No PowerShell no host do plug-in, execute<block ref="45319c3213f5bdc9039c7362649e2a60" prefix=" " category="inline-code"></block>.</block>
+  <block id="fe4f4e2f67179ac940fb0d3134165538" category="section-title">Lista de verificação do processo</block>
+  <block id="300131eea510ebc514da9ee63e30a589" category="open-title">Atualização do plug-in</block>
+  <block id="2f4eebb3cc0c81012fd198ece017a004" category="list-text">Coloque os hosts em modo de manutenção.</block>
+  <block id="d1d8726a1e8342319581aa5627ab7641" category="list-text">Instale os pré-requisitos lado a lado: Java 17 com<block ref="9687b2072b5af8d9d6bfee01412a8ab8" prefix=" " category="inline-code"></block> definido, e o .NET e o PowerShell, conforme necessário.</block>
+  <block id="8475e6708bd69cae27bbd9c45ebe22a5" category="list-text">Atualize o plug-in do SnapCenter.</block>
+  <block id="bab7897d2da9fb205a435f6702719c65" category="list-text">Confirme se o host e os serviços estão íntegros.</block>
+  <block id="e571c527df2a8fbcf499d5ec2af3c052" category="list-text">Retire os hosts do modo de manutenção.</block>
+  <block id="4e889913b205f0aac532d7d3b47fce02" category="list-text">Pare os serviços e elimine os processos obsoletos (use<block ref="38454b595d69ee95240504d774a77950" prefix=" " category="inline-code"></block> no Linux e AIX se necessário).</block>
+  <block id="fe663f220148211ac0863539ec8ee20e" category="list-text">Instale as novas versões do Java, do .NET e do PowerShell e atualize a configuração.</block>
+  <block id="877ec57b841b517364c08cfbb0d2f37b" category="list-text">Inicie os serviços.</block>
+  <block id="1e96c55d8f46e85492bf765d692d00d4" category="list-text">As versões do .NET e PowerShell a serem usadas estão especificadas na versão mais recente <block ref="c12c01bc09a3f61e41d7f2a98eb13862" category="inline-link-macro-rx"></block>.</block>
+  <block id="c9fd4d77bd3a24e6cb696e04175300d4" category="list-text">Para uma atualização de plug-in, use a versão do Java compatível com a versão de destino do SnapCenter. Para uma atualização somente de componente, use a versão do Java compatível com a versão instalada. O SnapCenter 6.2.1 e versões posteriores exigem Java 17; o SnapCenter 6.2 e versões anteriores exigem Java 11.</block>
+  <block id="6e4038762f1e57c2f59337c54c7ec629" category="list-text">Use o caminho de instalação do seu site se ele for diferente de<block ref="ad6569b575c0a3830082f4336038186a" prefix=" " category="inline-code"></block>.</block>
+  <block id="cdb508c5003a271ccfca09ba1d27ea95" category="sidebar">Atualize os hosts para a versão mais recente do SnapCenter</block>
 </blocks>

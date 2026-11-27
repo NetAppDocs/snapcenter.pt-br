@@ -1,0 +1,162 @@
+---
+permalink: upgrade/upgrade-hosts-plugins.html 
+sidebar: sidebar 
+keywords: upgrade, supported upgrade paths plugins hosts 
+summary: Atualize os plug-ins do SnapCenter a partir do SnapCenter, ou atualize apenas os componentes Java, .NET ou PowerShell nos hosts de plug-in sem alterar a versão do plug-in. 
+---
+= Atualize os plug-ins e hosts do SnapCenter
+:allow-uri-read: 
+:icons: font
+:imagesdir: ./media/
+
+
+[role="lead"]
+Você pode atualizar os plug-ins do SnapCenter a partir do SnapCenter, ou pode atualizar apenas os componentes Java, .NET ou PowerShell em um host sem alterar a versão do plug-in. Escolha a opção que melhor se adapta ao seu ambiente e coloque os hosts em modo de manutenção antes de começar.
+
+|===
+| Opção | Quando usar | Você interrompe e inicia os serviços manualmente? 
+
+
+| Atualização de plug-in de SnapCenter | Você atualiza o plug-in usando a interface de usuário do SnapCenter. | Não. O SnapCenter interrompe e reinicia os serviços. 
+
+
+| Atualização somente de componentes | Você altera apenas o Java, o .NET ou PowerShell (por exemplo, para corrigir uma CVE). A versão do plug-in permanece a mesma. | Sim. Você precisa parar e iniciar os serviços. 
+|===
+
+NOTE: Mantenha as versões antigas do Java, do .NET e do PowerShell instaladas até verificar se o host está funcionando corretamente com as novas versões.
+
+
+
+[[plug-in-upgrade-from-snapcenter]]
+== Atualização de plug-in de SnapCenter
+
+.Passos
+. Coloque todos os hosts afetados em modo de manutenção.
+. Prepare os pré-requisitos antes da atualização do plug-in (instale em paralelo; não remova a versão antiga ainda):
++
+.. Java 17: configure `JAVA_HOME` para Java 17; verifique se o comando `java -version` mostra a versão como 17 (No Windows, se o padrão do registro ainda for Java 11, a atualização poderá falhar mesmo com o Java 17 instalado.)
+.. .NET andPowerShell conforme exigido pela sua versão do SnapCenter.
+
+
+. No SnapCenter, atualize o plug-in no host.
+. Confirme se o host e os serviços estão em bom estado no SnapCenter.
+. Desinstale as versões mais antigas do Java, do .NET e do PowerShell, caso nenhum outro aplicativo no host exija seu uso.
+. Retire os hosts do modo de manutenção.
+
+
+[NOTE]
+====
+* Você não precisa parar manualmente o SnapCenter Plug-in Loader (SPL), o SnapCenter Plug-in Creator (SCC) ou os serviços  `PluginCreatorService`, nem usar  `pkill`.
+* A atualização do plug-in do SnapCenter interrompe e inicia os serviços para você.
+* Se o host não estiver preparado corretamente (por exemplo, versão incorreta do Java ou `JAVA_HOME`), a atualização poderá falhar ou os serviços poderão não iniciar após a atualização.
+
+
+====
+
+
+[[component-only-upgrade-no-plug-in-upgrade]]
+== Atualização apenas de componentes (sem atualização do plug-in)
+
+.Passos
+. Coloque todos os hosts afetados em modo de manutenção.
+. Pare os serviços do plug-in do SnapCenter conforme descrito em <<stop-services,Interrompa os serviços antes da atualização>>.
+. Limpe os processos obsoletos caso o processo de parada não os tenha eliminado.
+. Instale as novas versões do Java, .NET e PowerShell e atualize a configuração conforme necessário (por exemplo, defina `JAVA_HOME`).
+. Inicie os serviços de plug-in do SnapCenter conforme descrito em <<start-services,Inicie os serviços após a atualização>>.
+. Confirme o status do host e os serviços em SnapCenter.
+. Desinstale as versões mais antigas do Java, do .NET e do PowerShell, caso nenhum outro aplicativo no host exija seu uso.
+. Retire os hosts do modo de manutenção.
+
+
+
+
+[[stop-services-before-the-upgrade]]
+[[stop-services]]
+=== Interrompa os serviços antes da atualização
+
+Interrompa os serviços de plug-in do SnapCenter no host antes de instalar as novas versões do Java, do .NET ou do PowerShell.
+
+.Etapas para hosts Linux e AIX
+. Execute os seguintes comandos no host do plug-in:
++
+.. `/opt/NetApp/snapcenter/spl/bin/spl stop`
+.. `/opt/NetApp/snapcenter/scc/bin/scc stop`
+
+
+. Verifique se há processos restantes do SnapCenter executando  `ps -ef | grep -i snapcenter`.
+. Se ainda existirem processos obsoletos, execute os seguintes comandos:
++
+.. `pkill -f scAgent`
+.. `pkill -f '/opt/NetApp/snapcenter/spl'`
+.. `pkill -f '/opt/NetApp/snapcenter/scc'`
+
+
+. Execute  `ps -ef | grep -i snapcenter` novamente para confirmar que não restam processos do SnapCenter antes de continuar.
+
+
+.Etapas para hosts do Windows
+. No PowerShell no host do plug-in, execute `Stop-Service -Name PluginCreatorService -Force`.
+. Confirme se o serviço está parado.
+. Antes de continuar, encerre todos os processos Java e de agente restantes.
+
+
+
+
+[[start-services-after-the-upgrade]]
+[[start-services]]
+=== Inicie os serviços após a atualização
+
+Após instalar e configurar as novas versões do Java, .NET ou PowerShell, inicie os serviços de plug-in do SnapCenter no host.
+
+.Etapas para hosts Linux e AIX
+. Execute os seguintes comandos no host do plug-in:
++
+.. `/opt/NetApp/snapcenter/spl/bin/spl start`
+.. `/opt/NetApp/snapcenter/scc/bin/scc start`
+
+
+
+
+.Etapas para hosts do Windows
+. No PowerShell no host do plug-in, execute `Start-Service -Name PluginCreatorService`.
+
+
+
+
+[[process-checklist]]
+== Lista de verificação do processo
+
+[role="tabbed-block"]
+====
+.Atualização do plug-in
+--
+. Coloque os hosts em modo de manutenção.
+. Instale os pré-requisitos lado a lado: Java 17 com `JAVA_HOME` definido, e o .NET e o PowerShell, conforme necessário.
+. Atualize o plug-in do SnapCenter.
+. Confirme se o host e os serviços estão íntegros.
+. Desinstale as versões mais antigas do Java, do .NET e do PowerShell, caso nenhum outro aplicativo no host exija seu uso.
+. Retire os hosts do modo de manutenção.
+
+
+--
+.Atualização somente de componentes
+--
+. Coloque os hosts em modo de manutenção.
+. Pare os serviços e elimine os processos obsoletos (use `pkill` no Linux e AIX se necessário).
+. Instale as novas versões do Java, do .NET e do PowerShell e atualize a configuração.
+. Inicie os serviços.
+. Confirme se o host e os serviços estão íntegros.
+. Desinstale as versões mais antigas do Java, do .NET e do PowerShell, caso nenhum outro aplicativo no host exija seu uso.
+. Retire os hosts do modo de manutenção.
+
+
+--
+====
+[NOTE]
+====
+* As versões do .NET e PowerShell a serem usadas estão especificadas na versão mais recente link:https://library.netapp.com/ecm/ecm_download_file/ECMLP3359467["SnapCenter Notas de lançamento"^].
+* Para uma atualização de plug-in, use a versão do Java compatível com a versão de destino do SnapCenter. Para uma atualização somente de componente, use a versão do Java compatível com a versão instalada. O SnapCenter 6.2.1 e versões posteriores exigem Java 17; o SnapCenter 6.2 e versões anteriores exigem Java 11.
+* Use o caminho de instalação do seu site se ele for diferente de `/opt/NetApp/snapcenter`.
+
+
+====
