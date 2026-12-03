@@ -7,7 +7,7 @@ summary: Atualize os plug-ins do SnapCenter a partir do SnapCenter, ou atualize 
 = Atualize os plug-ins e hosts do SnapCenter
 :allow-uri-read: 
 :icons: font
-:imagesdir: ./media/
+:imagesdir: ../media/
 
 
 [role="lead"]
